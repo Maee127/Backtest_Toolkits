@@ -1,0 +1,13 @@
+[project]
+name = "backtest-toolkits"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.0,<3",
+    "pandas>=2.2,<3",
+    "matplotlib>=3.9,<4",
+    "yfinance>=0.2.54,<1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
